@@ -1,0 +1,119 @@
+{
+  "n_labelled": 200,
+  "ai_backend": "hf+gemini",
+  "complaint_accuracy": 0.75,
+  "keyword_baseline_accuracy": 0.665,
+  "per_class": {
+    "late_delivery": {
+      "precision": 0.38235294117647056,
+      "recall": 0.8125,
+      "f1-score": 0.52,
+      "support": 16.0
+    },
+    "damaged_wrong_item": {
+      "precision": 0.5454545454545454,
+      "recall": 0.75,
+      "f1-score": 0.631578947368421,
+      "support": 16.0
+    },
+    "missing_item": {
+      "precision": 0.9375,
+      "recall": 0.625,
+      "f1-score": 0.75,
+      "support": 24.0
+    },
+    "seller_communication": {
+      "precision": 0.7142857142857143,
+      "recall": 0.4166666666666667,
+      "f1-score": 0.5263157894736842,
+      "support": 12.0
+    },
+    "other": {
+      "precision": 0.38095238095238093,
+      "recall": 0.5,
+      "f1-score": 0.43243243243243246,
+      "support": 16.0
+    },
+    "no_complaint": {
+      "precision": 0.97,
+      "recall": 0.8362068965517241,
+      "f1-score": 0.8981481481481481,
+      "support": 116.0
+    }
+  },
+  "macro_f1": 0.6264125529037811,
+  "failure_patterns": [
+    {
+      "true": "no_complaint",
+      "predicted": "other",
+      "count": 11,
+      "examples": [
+        "recebi antes do prazo; o produto original otimo",
+        "Apesar que na imagem de venda NÃO dava pra ver que tinha Tantas corujas, folhas e flores estampadas. A criançada iria gostar mais. O preço …"
+      ]
+    },
+    {
+      "true": "missing_item",
+      "predicted": "late_delivery",
+      "count": 8,
+      "examples": [
+        "não posso recomendar pois não recebi o produto",
+        "Site dos correios informa que foi entregue, porém o produto não foi entregue."
+      ]
+    },
+    {
+      "true": "other",
+      "predicted": "damaged_wrong_item",
+      "count": 5,
+      "examples": [
+        "Qualidade.. Recebi, mas porém, não é original. Deveriam ser mais transparente, pq no site está constando que é uma peça original.",
+        "meu pedido veio errado, veio outro produto."
+      ]
+    },
+    {
+      "true": "seller_communication",
+      "predicted": "late_delivery",
+      "count": 5,
+      "examples": [
+        "Tivemos que retirar nos correios , maior burocracia , sempre comprei com a lannister e nunca tive esse problema , , não fiquei satisfeito ,…",
+        "Não recomendo essa transportadora targaryen eles falaram que vieram entregar aqui em casa um dia após eu ter feito a compra e não vinheram …"
+      ]
+    },
+    {
+      "true": "no_complaint",
+      "predicted": "damaged_wrong_item",
+      "count": 4,
+      "examples": [
+        "Não veio do jeito que eu queria mas deu certo",
+        "Devo ter equivocado quanto ao tipo de aluminio da mesma. esperava um e chegou outro tipo. Mas nada a reclamar além disso."
+      ]
+    }
+  ],
+  "sentiment_vs_stars": {
+    "n": 38579,
+    "agreement_all": 0.7664273309313357,
+    "agreement_non_neutral": 0.943248157718442,
+    "five_star_negative": 655,
+    "one_star_positive": 124,
+    "crosstab": {
+      "negative": {
+        "1": 5919,
+        "2": 1259,
+        "4": 875,
+        "5": 655
+      },
+      "neutral": {
+        "1": 2734,
+        "2": 762,
+        "4": 1382,
+        "5": 2354
+      },
+      "positive": {
+        "1": 124,
+        "2": 125,
+        "4": 3915,
+        "5": 18475
+      }
+    }
+  }
+}

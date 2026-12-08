@@ -1,0 +1,30 @@
+name: olist
+version: "1.0.0"
+config-version: 2
+profile: olist
+
+model-paths: ["models"]
+test-paths: ["tests"]
+macro-paths: ["macros"]
+target-path: target
+clean-targets: [target, dbt_packages, logs]
+
+vars:
+  # Payment reconciliation test (tests/assert_payments_reconcile.sql):
+  # an order "mismatches" when |payments - (items + freight)| > max(abs, rel * items_total).
+  # The test fails if more than reconcile_max_share of orders mismatch.
+  # Installment interest and vouchers explain most small gaps in Olist.
+  reconcile_abs_tolerance: 1.0
+  reconcile_rel_tolerance: 0.05
+  reconcile_max_share: 0.05
+  # Repurchase window used for retention (days after the purchase).
+  followup_days: 180
+
+models:
+  olist:
+    staging:
+      +schema: staging
+      +materialized: view
+    marts:
+      +schema: marts
+      +materialized: table

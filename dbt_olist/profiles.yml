@@ -1,0 +1,10 @@
+# dbt reads this file because run_all.py passes --profiles-dir pointing here.
+# OLIST_DUCKDB_PATH is set by run_all.py to the absolute path of data/olist.duckdb.
+# When you run dbt by hand from this folder, the default relative path is used.
+olist:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: "{{ env_var('OLIST_DUCKDB_PATH', '../data/olist.duckdb') }}"
+      threads: 4

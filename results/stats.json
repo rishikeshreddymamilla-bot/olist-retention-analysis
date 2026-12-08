@@ -1,0 +1,160 @@
+{
+  "unit": "customer first order with 180-day follow-up",
+  "n_customers": 68017,
+  "overall_repurchase_rate_180d": 0.018921740153196996,
+  "complaint_label_source": "ai",
+  "by_complaint_group": [
+    {
+      "group": "no_comment",
+      "customers": 39316,
+      "repurchasers": 726,
+      "repurchase_rate": 0.018465764574219147,
+      "ci_low": 0.017181282845658605,
+      "ci_high": 0.019844335895591494,
+      "diff_vs_no_complaint": -0.003577849869371659,
+      "diff_ci_low": -0.006232453528578861,
+      "diff_ci_high": -0.0010606142742196384,
+      "relative_rate": 0.8376922315291211
+    },
+    {
+      "group": "no_complaint",
+      "customers": 16921,
+      "repurchasers": 373,
+      "repurchase_rate": 0.022043614443590806,
+      "ci_low": 0.019937429230132586,
+      "ci_high": 0.02436676473499909,
+      "diff_vs_no_complaint": null,
+      "diff_ci_low": null,
+      "diff_ci_high": null,
+      "relative_rate": null
+    },
+    {
+      "group": "late_delivery",
+      "customers": 3786,
+      "repurchasers": 57,
+      "repurchase_rate": 0.015055467511885896,
+      "ci_low": 0.011639026621374822,
+      "ci_high": 0.019455007285089303,
+      "diff_vs_no_complaint": -0.00698814693170491,
+      "diff_ci_low": -0.011119623136988742,
+      "diff_ci_high": -0.002110446001001109,
+      "relative_rate": 0.6829854310150704
+    },
+    {
+      "group": "damaged_wrong_item",
+      "customers": 2621,
+      "repurchasers": 39,
+      "repurchase_rate": 0.014879816863792446,
+      "ci_low": 0.010903997260132775,
+      "ci_high": 0.020275584480192368,
+      "diff_vs_no_complaint": -0.00716379757979836,
+      "diff_ci_low": -0.011768596033293902,
+      "diff_ci_high": -0.0013715334004311807,
+      "relative_rate": 0.6750171076467345
+    },
+    {
+      "group": "other",
+      "customers": 2543,
+      "repurchasers": 38,
+      "repurchase_rate": 0.014942980731419583,
+      "ci_low": 0.010906237561526377,
+      "ci_high": 0.020442968940579346,
+      "diff_vs_no_complaint": -0.007100633712171223,
+      "diff_ci_low": -0.011758135477726427,
+      "diff_ci_high": -0.0012111612014716056,
+      "relative_rate": 0.677882511947321
+    },
+    {
+      "group": "missing_item",
+      "customers": 1566,
+      "repurchasers": 30,
+      "repurchase_rate": 0.019157088122605363,
+      "ci_low": 0.013451539406367785,
+      "ci_high": 0.02721591682749515,
+      "diff_vs_no_complaint": -0.0028865263209854435,
+      "diff_ci_low": -0.009046908892695634,
+      "diff_ci_high": 0.005442983643480993,
+      "relative_rate": 0.8690538555565827
+    },
+    {
+      "group": "seller_communication",
+      "customers": 706,
+      "repurchasers": 15,
+      "repurchase_rate": 0.021246458923512748,
+      "ci_low": 0.01291719473536371,
+      "ci_high": 0.03475747740469014,
+      "diff_vs_no_complaint": -0.0007971555200780578,
+      "diff_ci_low": -0.009444332469375004,
+      "diff_ci_high": 0.012877040491099601,
+      "relative_rate": 0.9638373497178531
+    },
+    {
+      "group": "no_review",
+      "customers": 558,
+      "repurchasers": 9,
+      "repurchase_rate": 0.016129032258064516,
+      "ci_low": 0.008508297245573703,
+      "ci_high": 0.030366475126225576,
+      "diff_vs_no_complaint": -0.00591458218552629,
+      "diff_ci_low": -0.013881553341936595,
+      "diff_ci_high": 0.00847780453723586,
+      "relative_rate": 0.7316872783879615
+    }
+  ],
+  "chi_square_all_groups": {
+    "groups": [
+      "damaged_wrong_item",
+      "late_delivery",
+      "missing_item",
+      "no_complaint",
+      "other",
+      "seller_communication"
+    ],
+    "n": 28143,
+    "chi2": 15.34081978367922,
+    "dof": 5,
+    "p_value": 0.00900113971509766,
+    "cramers_v": 0.023347430361465967,
+    "min_expected_count": 13.847564225562307,
+    "warning": null
+  },
+  "chi_square_complaint_types_only": {
+    "groups": [
+      "damaged_wrong_item",
+      "late_delivery",
+      "missing_item",
+      "other",
+      "seller_communication"
+    ],
+    "n": 11222,
+    "chi2": 2.83645920973154,
+    "dof": 4,
+    "p_value": 0.5855557394913871,
+    "cramers_v": 0.01589838973263808,
+    "min_expected_count": 11.261272500445553,
+    "warning": null
+  },
+  "late_vs_on_time": {
+    "late": {
+      "customers": 5181,
+      "repurchasers": 79,
+      "rate": 0.015248021617448369
+    },
+    "on_time": {
+      "customers": 61445,
+      "repurchasers": 1184,
+      "rate": 0.01926926519651721
+    },
+    "diff_late_minus_on_time": -0.0040212435790688405,
+    "ci_low": -0.007218408859130939,
+    "ci_high": -0.00015982310015692737,
+    "relative_rate": 0.7913130813210432,
+    "z": -2.0382838213292573,
+    "p_value": 0.04152155691056736,
+    "cohens_h": -0.030929263121692974,
+    "effect_size_label": "negligible",
+    "avg_review_score_late": 2.1559596758252617,
+    "avg_review_score_on_time": 4.263446582071224
+  },
+  "caveat": "Observational data: differences are associations, not causal effects."
+}

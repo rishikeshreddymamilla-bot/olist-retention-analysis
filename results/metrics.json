@@ -1,0 +1,101 @@
+{
+  "target": "review_score <= 2",
+  "n_rows": 95824,
+  "n_train": 77304,
+  "n_test": 18520,
+  "train_until_month": "2018-05",
+  "positive_rate_train": 0.13543930456380007,
+  "positive_rate_test": 0.09730021598272139,
+  "auc_train": 0.7390884417361706,
+  "auc_test": 0.6288039940202821,
+  "auc_test_lateness_only": 0.6102125597444001,
+  "brier_test": 0.08383147090895722,
+  "brier_test_constant_baseline": 0.08928747403023252,
+  "calibration": {
+    "mean_predicted": [
+      0.0398824440232705,
+      0.060713082186622205,
+      0.07424270613711816,
+      0.0854206730631046,
+      0.09594139560554353,
+      0.10669793230000475,
+      0.1189639000836051,
+      0.1345362983142685,
+      0.16021037944105548,
+      0.29302499126290965
+    ],
+    "observed": [
+      0.06371490280777538,
+      0.07829373650107992,
+      0.07127429805615551,
+      0.06479481641468683,
+      0.07451403887688984,
+      0.07613390928725702,
+      0.08909287257019438,
+      0.08045356371490281,
+      0.09287257019438445,
+      0.2818574514038877
+    ]
+  },
+  "top_coefficients": [
+    {
+      "feature": "cat__category_food_drink",
+      "coef": -1.1732296891915057,
+      "odds_ratio": 0.30936616947071527
+    },
+    {
+      "feature": "cat__category_fashion_male_clothing",
+      "coef": 0.9206126040717952,
+      "odds_ratio": 2.510828062390604
+    },
+    {
+      "feature": "cat__category_books_general_interest",
+      "coef": -0.8789172036692413,
+      "odds_ratio": 0.41523228033987364
+    },
+    {
+      "feature": "cat__category_audio",
+      "coef": 0.815124191367274,
+      "odds_ratio": 2.2594562598882773
+    },
+    {
+      "feature": "num__days_late",
+      "coef": 0.5643416743850872,
+      "odds_ratio": 1.7582898743605337
+    },
+    {
+      "feature": "cat__category_fixed_telephony",
+      "coef": 0.54891898364426,
+      "odds_ratio": 1.7313803553782001
+    },
+    {
+      "feature": "cat__category_drinks",
+      "coef": -0.5400484302237187,
+      "odds_ratio": 0.5827200304291585
+    },
+    {
+      "feature": "cat__category_luggage_accessories",
+      "coef": -0.46886633251136717,
+      "odds_ratio": 0.6257112148134629
+    },
+    {
+      "feature": "cat__category_kitchen_dining_laundry_garden_furniture",
+      "coef": -0.46678608881870587,
+      "odds_ratio": 0.6270142014164571
+    },
+    {
+      "feature": "num__late_days",
+      "coef": 0.46342286421934953,
+      "odds_ratio": 1.5895053452600627
+    }
+  ],
+  "features": [
+    "days_late",
+    "late_days",
+    "n_items",
+    "price",
+    "freight_value",
+    "distance_km",
+    "category"
+  ]
+}

@@ -1,0 +1,257 @@
+{
+  "revenue_total": 15735527.03,
+  "orders_total": 98199,
+  "aov": 160.2412145744865,
+  "first_month": "2016-09-01",
+  "last_month": "2018-09-01",
+  "best_month": {
+    "month": "2017-11-01",
+    "revenue": 1172191.68
+  },
+  "customers_total": 94990,
+  "repeat_rate_overall": 0.0304,
+  "repeat_rate_lowest_states": [
+    {
+      "state": "CE",
+      "customers": 1299,
+      "repeat_rate": 0.0162
+    },
+    {
+      "state": "MA",
+      "customers": 713,
+      "repeat_rate": 0.0224
+    },
+    {
+      "state": "PE",
+      "customers": 1597,
+      "repeat_rate": 0.0232
+    }
+  ],
+  "repeat_rate_highest_states": [
+    {
+      "state": "RJ",
+      "customers": 12237,
+      "repeat_rate": 0.0338
+    },
+    {
+      "state": "MT",
+      "customers": 871,
+      "repeat_rate": 0.0333
+    },
+    {
+      "state": "GO",
+      "customers": 1933,
+      "repeat_rate": 0.0316
+    }
+  ],
+  "late_rate_overall": 0.06773705377503213,
+  "late_rate_worst_states": [
+    {
+      "state": "AL",
+      "delivered_orders": 397,
+      "late_rate": 0.2141
+    },
+    {
+      "state": "MA",
+      "delivered_orders": 717,
+      "late_rate": 0.1743
+    },
+    {
+      "state": "SE",
+      "delivered_orders": 335,
+      "late_rate": 0.1522
+    },
+    {
+      "state": "PI",
+      "delivered_orders": 476,
+      "late_rate": 0.1387
+    },
+    {
+      "state": "CE",
+      "delivered_orders": 1279,
+      "late_rate": 0.1376
+    }
+  ],
+  "late_rate_worst_sellers": [
+    {
+      "seller_id": "ad781527c93d00d89a11eecd9dcad7c1",
+      "delivered_orders": 36,
+      "late_rate": 0.3333,
+      "avg_review_score": 3.28
+    },
+    {
+      "seller_id": "ede0c03645598cdfc63ca8237acbe73d",
+      "delivered_orders": 43,
+      "late_rate": 0.3256,
+      "avg_review_score": 3.57
+    },
+    {
+      "seller_id": "54965bbe3e4f07ae045b90b0b8541f52",
+      "delivered_orders": 73,
+      "late_rate": 0.3014,
+      "avg_review_score": 3.14
+    },
+    {
+      "seller_id": "2a1348e9addc1af5aaa619b1a3679d6b",
+      "delivered_orders": 45,
+      "late_rate": 0.2889,
+      "avg_review_score": 3.27
+    },
+    {
+      "seller_id": "835f0f7810c76831d6c7d24c7a646d4d",
+      "delivered_orders": 41,
+      "late_rate": 0.2683,
+      "avg_review_score": 3.41
+    }
+  ],
+  "avg_score_late": 2.271,
+  "share_1_2_stars_late": 0.6241,
+  "reviewed_orders_late": 6382,
+  "avg_score_on_time": 4.29,
+  "share_1_2_stars_on_time": 0.0927,
+  "reviewed_orders_on_time": 89448,
+  "negative_review_rate_overall": 0.1468892199487195,
+  "reviews_total": 98673,
+  "fix_first": {
+    "state": [
+      {
+        "entity": "RJ",
+        "reviews": 12687,
+        "negative_rate": 0.2069,
+        "late_rate": 0.1192,
+        "excess_negative_reviews": 761.4
+      },
+      {
+        "entity": "BA",
+        "reviews": 3340,
+        "negative_rate": 0.1889,
+        "late_rate": 0.1189,
+        "excess_negative_reviews": 140.4
+      },
+      {
+        "entity": "CE",
+        "reviews": 1326,
+        "negative_rate": 0.1968,
+        "late_rate": 0.1367,
+        "excess_negative_reviews": 66.2
+      },
+      {
+        "entity": "MA",
+        "reviews": 742,
+        "negative_rate": 0.2183,
+        "late_rate": 0.1713,
+        "excess_negative_reviews": 53.0
+      },
+      {
+        "entity": "PA",
+        "reviews": 962,
+        "negative_rate": 0.1954,
+        "late_rate": 0.1072,
+        "excess_negative_reviews": 46.7
+      }
+    ],
+    "seller": [
+      {
+        "entity": "7c67e1448b00f6e969d365cea6b010ab",
+        "reviews": 975,
+        "negative_rate": 0.2574,
+        "late_rate": 0.0901,
+        "excess_negative_reviews": 107.8
+      },
+      {
+        "entity": "2eb70248d66e0e3ef83659f71b244378",
+        "reviews": 197,
+        "negative_rate": 0.5025,
+        "late_rate": 0.1093,
+        "excess_negative_reviews": 70.1
+      },
+      {
+        "entity": "4a3ca9315b744ce9f8e9374361493884",
+        "reviews": 1735,
+        "negative_rate": 0.1844,
+        "late_rate": 0.0986,
+        "excess_negative_reviews": 65.1
+      },
+      {
+        "entity": "1ca7077d890b907f89be8c954a02686a",
+        "reviews": 114,
+        "negative_rate": 0.614,
+        "late_rate": 0.1682,
+        "excess_negative_reviews": 53.3
+      },
+      {
+        "entity": "6560211a19b47992c3666cc44a7e94c0",
+        "reviews": 1820,
+        "negative_rate": 0.1692,
+        "late_rate": 0.0526,
+        "excess_negative_reviews": 40.7
+      }
+    ],
+    "category": [
+      {
+        "entity": "bed_bath_table",
+        "reviews": 9225,
+        "negative_rate": 0.1656,
+        "late_rate": 0.0733,
+        "excess_negative_reviews": 172.9
+      },
+      {
+        "entity": "office_furniture",
+        "reviews": 1260,
+        "negative_rate": 0.2262,
+        "late_rate": 0.0798,
+        "excess_negative_reviews": 99.9
+      },
+      {
+        "entity": "furniture_decor",
+        "reviews": 6280,
+        "negative_rate": 0.1621,
+        "late_rate": 0.0715,
+        "excess_negative_reviews": 95.5
+      },
+      {
+        "entity": "computers_accessories",
+        "reviews": 6630,
+        "negative_rate": 0.1605,
+        "late_rate": 0.0628,
+        "excess_negative_reviews": 90.1
+      },
+      {
+        "entity": "uncategorized",
+        "reviews": 1404,
+        "negative_rate": 0.1916,
+        "late_rate": 0.0712,
+        "excess_negative_reviews": 62.8
+      }
+    ]
+  },
+  "unfulfilled_orders": {
+    "reviews": 756,
+    "negative_rate": 0.794973544973545,
+    "avg_score": 1.7195767195767195,
+    "excess_negative_reviews": 489.9517497187681,
+    "by_status": [
+      {
+        "order_status": "unavailable",
+        "n": 603
+      },
+      {
+        "order_status": "canceled",
+        "n": 164
+      },
+      {
+        "order_status": "created",
+        "n": 5
+      },
+      {
+        "order_status": "invoiced",
+        "n": 2
+      },
+      {
+        "order_status": "shipped",
+        "n": 1
+      }
+    ]
+  },
+  "is_sample_data": false
+}

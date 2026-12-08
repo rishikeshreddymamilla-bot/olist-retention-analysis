@@ -1,0 +1,30 @@
+# data and the warehouse (download data yourself; never commit it)
+data/
+*.duckdb
+*.duckdb.wal
+
+# dbt artifacts
+dbt_olist/target/
+dbt_olist/dbt_packages/
+dbt_olist/logs/
+logs/
+
+# python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# secrets (the Gemini key lives in an environment variable, never in a file)
+.env
+*.key
+
+# results/ and reports/ ARE committed: they hold the real findings, memo and charts.
+# Re-run on the real data (not --sample) before committing.
