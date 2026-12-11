@@ -128,6 +128,17 @@ _Filled in automatically by `python run_all.py --steps report` from `results/*.j
 
 Full write-up: [`reports/memo.md`](reports/memo.md) · slide outline: [`reports/slides_outline.md`](reports/slides_outline.md)
 
+## Dashboard (Streamlit)
+![Streamlit dashboard: executive overview](docs/overview.png)
+![Streamlit dashboard: delivery and retention](docs/delivery.png)
+
+## Power BI report
+The same data as a 4-page Power BI report (star schema, 17 DAX measures, seller drill-through).
+Late orders average 2.27★ vs 4.29★ on time, and the report's numbers match the SQL results exactly.
+Details: [`powerbi/README.md`](powerbi/README.md) · PDF: [`powerbi/olist_report.pdf`](powerbi/olist_report.pdf)
+
+![Power BI overview](docs/powerbi_overview.png)
+
 ## Limitations
 - **Correlation, not causation.** Late delivery, remote states and rarely re-bought categories go
   together. The stats show differences in repurchase, not what causes them. A voucher A/B test for
@@ -139,8 +150,6 @@ Full write-up: [`reports/memo.md`](reports/memo.md) · slide outline: [`reports/
   no category of their own, and low-star reviews with no real complaint had no "no complaint" option in
   the Gemini prompt. A next version would add "lost/never delivered" and "carrier problem" categories,
   allow "no complaint", and allow more than one label per review, then validate on a fresh labelled set.
-- **Theme summaries** come from a small local model (Gemma 4) and can contain mistakes; they're a quick
-  overview, not evidence.
 - **Comments are optional.** Only ~40% of reviews have text, and people who write may differ from those who don't.
 - **Distance** is approximated from zip-prefix centroids; the main seller/category is the most expensive item.
 - **The payment reconciliation test** uses tolerances (installment interest and vouchers create small gaps);
@@ -148,4 +157,4 @@ Full write-up: [`reports/memo.md`](reports/memo.md) · slide outline: [`reports/
 
 ## Tech
 DuckDB · dbt-core + dbt-duckdb · pandas · SciPy · scikit-learn · Hugging Face transformers (CPU) ·
-Gemini API (free tier) · Ollama (Gemma 4) · Streamlit · Plotly · Matplotlib
+Gemini API (free tier) · Streamlit · Power BI (DAX, star schema) · Plotly · Matplotlib

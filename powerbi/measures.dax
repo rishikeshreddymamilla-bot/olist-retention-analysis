@@ -1,0 +1,68 @@
+// DAX measures for the Olist Power BI report.
+// Create each one in Power BI Desktop: select the fact_orders table -> New measure -> paste ONE block.
+// Then set its format (Measure tools ribbon): % for rates, currency R$ for money, 2 decimals for stars.
+
+// ---------- Core KPIs ----------
+Valid Orders =
+CALCULATE ( COUNTROWS ( fact_orders ), fact_orders[is_valid_order] = 1 )
+
+Revenue =
+CALCULATE ( SUM ( fact_orders[order_total] ), fact_orders[is_valid_order] = 1 )
+
+AOV =
+DIVIDE ( [Revenue], [Valid Orders] )
+
+Avg Review =
+AVERAGE ( fact_orders[review_score] )
+
+// AVERAGE of a 1/0 column = a rate; blanks (never delivered) are ignored
+Late Rate =
+AVERAGE ( fact_orders[is_late] )
+
+Bad Review Rate =
+AVERAGE ( fact_orders[is_bad_review] )
+
+// Retention: first orders only, and only orders with a full 180-day window (blank otherwise)
+Repurchase Rate 180d =
+CALCULATE ( AVERAGE ( fact_orders[repurchase_180d] ), fact_orders[is_first_order] = 1 )
+
+// ---------- Time intelligence (needs dim_date marked as a date table) ----------
+Revenue Prev Month =
+CALCULATE ( [Revenue], DATEADD ( dim_date[date], -1, MONTH ) )
+
+Revenue MoM % =
+DIVIDE ( [Revenue] - [Revenue Prev Month], [Revenue Prev Month] )
+
+// ---------- Fix-first priority (same logic as sql/08_fix_first_priority.sql) ----------
+Reviews =
+COUNT ( fact_orders[review_score] )
+
+Marketplace Bad Review Rate =
+CALCULATE ( [Bad Review Rate], REMOVEFILTERS () )
+
+// How many more 1-2 star reviews this seller/state/category caused than an average one would have
+Excess Bad Reviews =
+[Reviews] * ( [Bad Review Rate] - [Marketplace Bad Review Rate] )
+
+// ---------- Late vs on time (for cards and the delivery page) ----------
+Avg Review Late =
+CALCULATE ( [Avg Review], fact_orders[is_late] = 1 )
+
+// In DAX, BLANK = 0 is TRUE, so a plain "= 0" filter also pulls in never-delivered orders
+// (is_late is blank for them) and drags the on-time numbers down (4.21 instead of 4.29 stars).
+// NOT ISBLANK(...) keeps only delivered orders, so these match the SQL results.
+Avg Review On Time =
+CALCULATE ( [Avg Review], fact_orders[is_late] == 0, NOT ISBLANK ( fact_orders[is_late] ) )
+
+Repurchase Late =
+CALCULATE ( [Repurchase Rate 180d], fact_orders[is_late] = 1 )
+
+Repurchase On Time =
+CALCULATE ( [Repurchase Rate 180d], fact_orders[is_late] == 0, NOT ISBLANK ( fact_orders[is_late] ) )
+
+// ---------- Complaints ----------
+Complaint Share =
+DIVIDE (
+    COUNTROWS ( fact_orders ),
+    CALCULATE ( COUNTROWS ( fact_orders ), REMOVEFILTERS ( fact_orders[complaint_type] ) )
+)
